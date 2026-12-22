@@ -1,5 +1,6 @@
 package construtores;
 
+import construtores.Aluno.MATRICULA;
 import construtores.Aluno.STATUS;
 
 public class Construtor {
@@ -17,5 +18,9 @@ public class Construtor {
         }
 
         System.out.println(" média do aluno é: " + alu.calcularMediaAluno());
+
+        //USA ENUM MATRICULA
+        alu.situacaoMatricula = MATRICULA.MATRICULADO;
+        System.out.println("O aluno está: " + alu.situacaoMatricula);
     }
 }
