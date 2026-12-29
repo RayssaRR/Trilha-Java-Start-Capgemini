@@ -35,6 +35,9 @@ public class PessoaDao extends Dao {
     }
 
     public void excluirPessoa(Pessoa p) throws SQLException {
+        if (p == null) {
+            throw new SQLException("Pessoa nao encontrada.");
+        }
         open();
         try (PreparedStatement stmt = con.prepareStatement(
                 "delete from pessoa where idPessoa = ?")) {
